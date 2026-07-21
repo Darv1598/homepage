@@ -4,13 +4,23 @@
   justify-content: space-between;
   margin: 0 20px;
   border-bottom: 1px solid #ccc;
-  width: 100wv;
+  min-width: 1400px;
+  min-height: 91px;
+  padding: 10px 20px;
+  width: 1461px;
+  height: 90.9844px;
 
+  
   .menu {
     display: flex;
-
+    gap: 20px;
+    color: #5e5e5e;
+  
+  
+    
     p {
-      margin: 0 10px;
+      padding: 5px 25px 0px;
+      margin: 0px;
     }
   }
   .sign-up{

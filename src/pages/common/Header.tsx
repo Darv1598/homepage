@@ -1,7 +1,7 @@
 import React from 'react'
 import './Header.scss';
 import { useNavigate } from 'react-router-dom';
-
+import logoimg from '../logo.png'
 
 export default function Header() {
   
@@ -16,7 +16,7 @@ export default function Header() {
       onClick={()=>{
         navigate('/')
       }}
-      >로고</h1>
+      ><img src={logoimg} alt="교회로고"/></h1>
 
       <div
        className='menu'
@@ -26,15 +26,36 @@ export default function Header() {
           navigate('/about')
         }}
         >교회소개</p>
+        
         <p
          onClick={()=>{
           navigate('/worship')
         }}>말씀과찬양</p>
-        <p>교회조직</p>
-        <p>주일학교</p>
-        <p>선교및구제</p>
-        <p>양육</p>
-        <p>갤러리</p>
+        
+        <p
+        onClick={()=>{
+          navigate('/org')
+        }}>교회조직</p>
+        
+        <p
+        onClick={()=>{
+          navigate('/school')
+        }}>주일학교</p>
+        
+        <p
+        onClick={()=>{
+          navigate('/mission')
+        }}>선교및구제</p>
+        
+        <p
+        onClick={()=>{
+          navigate('/raise')
+        }}>양육</p>
+        
+        <p
+        onClick={()=>{
+          navigate('/gallery')
+        }}>갤러리</p>
       </div>
 
       <div 
