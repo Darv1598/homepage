@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 20px;
+  border-bottom: 1px solid #ccc;
+  width: 100wv;
+
+  .menu {
+    display: flex;
+
+    p {
+      margin: 0 10px;
+    }
+  }
+  .sign-up{
+    display:flex;
+    padding: 10px;
+  }
+
+}
+
+
+
