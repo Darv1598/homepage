@@ -2,43 +2,46 @@
 
 .Visual {
   width: 100%;
+  height: 800px;
   position: relative;
   
   // 텍스트 스타일
-  .top1 {
-    font-size: 28px;
+
+  .text-box {
     position: absolute;
-    top: 20%;
+    top: 28%; 
     left: 50%;
     transform: translate(-50%, -50%);
-    font-family: 'Nanum Myeongjo', serif;
+    z-index: 40;
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    pointer-events: none;
+  }
+
+  .top1 {
+    font-size: 28px;
+      font-family: 'Nanum Myeongjo', serif;
+      margin-bottom: 15px;
   }
 
   .top2 {
-    font-size: 58px;
-    top: 27%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-family: 'GmarketSansBold', sans-serif;
+    font-size: 65px; 
+      font-family: 'GmarketSansBold', sans-serif;
+      margin-bottom: 15px;
     
   }
   
   .top3 {
-    font-size: 18px;
-    top: 33%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-family: 'Nanum Myeongjo', serif;
+    font-size: 20px;
+      font-family: 'Nanum Myeongjo', serif;
   }
 
   .top1, .top2, .top3 {
-    position: absolute;
-    font-family: 'Nanum Myeongjo', serif;
-    font-weight: bold;
-    text-align: center;
-    color: #fff;
-    z-index: 20;
-
+      color: #ffffff; 
+      font-weight: bold;
+      text-align: center;
+      margin: 0;
   }
 
   // 메인 이미지 및 스와이퍼 영역
@@ -48,6 +51,7 @@
     height: 100%; //
     overflow: hidden;
     border-radius: 400px;
+    z-index: 30;
 
     
     .overlay {

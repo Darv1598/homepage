@@ -10,7 +10,7 @@ import { Autoplay, EffectFade } from 'swiper/modules';
 export default function Visual() {
   return (
     <div className='Visual'>
-      
+      <div className='text-box'>
       <p className='top1'>
       Welcome to Aeyang Church
     </p>
@@ -23,7 +23,7 @@ export default function Visual() {
       수고하고 무거운 짐 진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라. 마태복음 11:28
     </p>
 
-    
+    </div>
 
 
     <div className='main-img'>
