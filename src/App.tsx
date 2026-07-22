@@ -10,6 +10,7 @@ import Raise from './pages/raise/Raise';
 import Gallery from './pages/gallery/Gallery';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import Header from './pages/common/Header';
+import Visual from './pages/home/sections/Visual';
 
 
 
@@ -17,6 +18,7 @@ import Header from './pages/common/Header';
 
 function App() {
   return (
+    
     <BrowserRouter>
       {/* 상단 네비게이션바 (선택사항) */}
       <Header></Header>

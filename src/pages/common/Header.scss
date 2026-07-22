@@ -3,31 +3,99 @@
   align-items: center;
   justify-content: space-between;
   margin: 0 20px;
-  border-bottom: 1px solid #ccc;
+  
   min-width: 1400px;
   min-height: 91px;
   padding: 10px 20px;
-  width: 1461px;
-  height: 90.9844px;
+  // background-color: aqua;
 
-  
-  .menu {
+}
+
+
+
+.menu {
+  display: flex;
+  gap: 20px;
+  color: #5e5e5e;
+
+
+  .menu-item {
+    position: relative;
+    grid-row: 1 / 2;
+    height: 100%;
     display: flex;
-    gap: 20px;
-    color: #5e5e5e;
-  
-  
+    align-items: center;
     
-    p {
-      padding: 5px 25px 0px;
-      margin: 0px;
+
+    .menu-face {
+      cursor: pointer;
+      transition: color 100ms;
+      
+    }
+
+    .menu-body {
+      display: none;
+      animation: none;
+      position: absolute;
+      left: 50%;
+      top: 300%;
+      margin-top: -18px;
+      transform: translateX(-50%);
+      z-index: 99;
+      width: 190px;
+      padding: 15px 12px 32px 0px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.3);
+      background-color: #ffffff;
+      font-size: 15px;
+      line-height: 1;
+      .menu-part {
+        color: #000;
+        
+        &:hover {
+          cursor: pointer;
+          opacity: 0.8;
+        }
+      }
+
+      .menu-part:not(:first-child) {
+        margin-top: 10px;
+      }
+    }
+
+    &:hover {
+      .menu-face {
+        color: #3e8ddb;
+      }
+
+      .menu-body {
+        display: block;
+        animation: menu-body-fade 150ms;
+      }
     }
   }
-  .sign-up{
-    display:flex;
-    padding: 10px;
-  }
+  
 
+
+  
+}
+
+p {
+  padding: 5px 25px 0px;
+  margin: 0px;
+  right: 50px;
+}
+
+.sign-up {
+  display: flex;
+  padding: 10px;
+}
+.sign_up {
+  color: #5177b0;
+}
+.sign_up:hover {
+  cursor: pointer;
+  color: #000;
 }
 
 

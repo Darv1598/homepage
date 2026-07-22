@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap');
+
+
+.Message {
+  width: 100%;
+  padding: 140px 20px;
+  max-width:  1400px;
+  max-height: 700px;
+  margin: 0 auto;
+  text-align: center;
+  box-sizing: border-box;
+  position: relative;
+  margin-top: -18px;
+  
+}
+.Middle1 {
+    font-size: 26px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'GmarketSansBold', serif;
+}
+.Middle2 {
+  font-size: 60px;
+  position: absolute;
+  top: 37%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'GmarketSansBold', sans-serif;
+  font-weight: 700;
+}
+
+.Middle1, .Middle2, .Middle3 {
+  position: absolute;
+    font-family: 'Nanum Myeongjo', serif;
+    font-weight: bold;
+    text-align: center;
+    color: #666666;
+    z-index: 20;
+}

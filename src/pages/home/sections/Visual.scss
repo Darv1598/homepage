@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap');
+
+.Visual {
+  width: 100%;
+  position: relative;
+  
+  // 텍스트 스타일
+  .top1 {
+    font-size: 28px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Nanum Myeongjo', serif;
+  }
+
+  .top2 {
+    font-size: 58px;
+    top: 27%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'GmarketSansBold', sans-serif;
+    
+  }
+  
+  .top3 {
+    font-size: 18px;
+    top: 33%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Nanum Myeongjo', serif;
+  }
+
+  .top1, .top2, .top3 {
+    position: absolute;
+    font-family: 'Nanum Myeongjo', serif;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    z-index: 20;
+
+  }
+
+  // 메인 이미지 및 스와이퍼 영역
+  .main-img {
+    position: relative;
+    width: 100%;
+    height: 100%; //
+    overflow: hidden;
+    border-radius: 400px;
+
+    
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(35, 72, 137, 0.5); 
+      z-index: 10; 
+      pointer-events: none;
+      border-radius: 100px; 
+    }
+
+    // Swiper 내부 스타일
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      width: 100%;
+      height: 100%;
+      
+      img {
+        display: block;
+        width: 100%;  
+        height: 100%; 
+        object-fit: cover; 
+        object-position: center;
+      }
+    }
+  }
+}
