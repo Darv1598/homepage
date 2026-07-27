@@ -11,8 +11,10 @@
   --info-m5: #5b2c6f;
 
   width: 100%;
+  position: relative;
+  z-index: 1;
   background-color: var(--info-bg);
-  padding: 72px 40px 88px;
+  padding: 72px 40px 130px;
   box-sizing: border-box;
   font-family: 'GmarketSansBold', 'Noto Sans KR', sans-serif;
 
@@ -56,22 +58,35 @@
   max-width: 1280px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(280px, 1fr) minmax(260px, 0.9fr) minmax(280px, 1fr);
-  gap: 48px 40px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.75fr) minmax(0, 1fr);
+  gap: 48px 20px;
+  align-items: stretch;
 }
 
 .info-col--schedule,
 .info-col--ministry {
   display: flex;
   flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 400px;
+}
+
+.info-col--schedule {
+  justify-self: end;
+  margin-right: -52px;
+}
+
+.info-col--ministry {
+  justify-self: start;
 }
 
 .info-col--schedule {
   .info-schedule-body {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    margin-top: auto;
+    gap: 16px;
   }
 }
 
@@ -162,6 +177,7 @@
 .info-ministry-list {
   list-style: none;
   margin: 0;
+  margin-top: auto;
   padding: 0;
   display: flex;
   flex-direction: column;
@@ -236,6 +252,16 @@
     gap: 40px 32px;
   }
 
+  .info-col--schedule,
+  .info-col--ministry {
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .info-col--schedule {
+    margin-right: 0;
+  }
+
   .info-col--visual {
     grid-column: 1 / -1;
     order: -1;
@@ -249,7 +275,7 @@
 
 @media (max-width: 720px) {
   .information {
-    padding: 48px 20px 64px;
+    padding: 48px 20px 100px;
   }
 
   .info-layout {
@@ -278,7 +304,7 @@
   .info-col--schedule .info-schedule-body {
     flex: none;
     justify-content: flex-start;
-    gap: 20px;
+    gap: 24px;
   }
 
   .info-schedule-block + .info-schedule-block {

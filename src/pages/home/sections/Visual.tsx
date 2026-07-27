@@ -11,13 +11,16 @@ function getBrowserZoom() {
   return window.outerWidth / window.innerWidth
 }
 
+const BASE_HEIGHT = 800
+
 export default function Visual() {
-  const [zoomedOut, setZoomedOut] = useState(false)
+  const [zoomScale, setZoomScale] = useState(1)
 
   useEffect(() => {
     const update = () => {
-      // 100% 미만(약 95% 이하)이면 다른 섹션과 같이 폭 제한
-      setZoomedOut(getBrowserZoom() < 0.95)
+      const zoom = getBrowserZoom()
+      // 줌 인(>100%)은 유지, 줌 아웃만 비율만큼 단계적으로 축소
+      setZoomScale(zoom < 1 ? Math.max(zoom, 0.5) : 1)
     }
 
     update()
@@ -31,7 +34,15 @@ export default function Visual() {
   }, [])
 
   return (
-    <div className={`Visual${zoomedOut ? ' is-zoomed-out' : ''}`}>
+    <div
+      className='Visual'
+      style={
+        {
+          '--zoom-scale': zoomScale,
+          '--visual-height': `${BASE_HEIGHT * zoomScale}px`,
+        } as React.CSSProperties
+      }
+    >
       <div className='text-box'>
         <p className='top1'>Welcome to Aeyang Church</p>
         <p className='top2'>애양교회에 오신 여러분을 환영합니다</p>
