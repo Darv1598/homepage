@@ -4,7 +4,14 @@
   width: 100%;
   height: 800px;
   position: relative;
-  
+
+  // 90% / 80% 등 줌 아웃 시: Header(min-width: 1400px)와 맞춰 축소
+  &.is-zoomed-out {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
   // 텍스트 스타일
 
   .text-box {

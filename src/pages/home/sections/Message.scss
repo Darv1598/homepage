@@ -9,12 +9,45 @@
   margin: -450px auto 0 auto; 
   background-color: #ffffff;
   border-radius: 80px 80px 0 0;
-  padding: 500px 20px 80px 20px;
+  padding: 500px 0 80px 20px;
   text-align: center;
   box-sizing: border-box;
   background-color: #dadeda;
   
 }
+
+.message-body {
+  .reveal-item {
+    opacity: 0;
+    transform: translateY(36px);
+    transition: none;
+    will-change: opacity, transform;
+  }
+
+  &.is-revealed .reveal-item {
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+      opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  &.is-revealed .Middle1.reveal-item { transition-delay: 0.05s; }
+  &.is-revealed .Middle2.reveal-item { transition-delay: 0.18s; }
+  &.is-revealed .Middle3.reveal-item { transition-delay: 0.3s; }
+  &.is-revealed .Pst.reveal-item { transition-delay: 0.42s; }
+  &.is-revealed .Prs.reveal-item { transition-delay: 0.56s; }
+  &.is-revealed .Pry.reveal-item { transition-delay: 0.7s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-body .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 .Middle1 {
     font-size: 24px;
     font-family: 'GmarketSansBold', sans-serif;
@@ -54,21 +87,28 @@
   gap: 30px;
   justify-content: center;
   padding-top: 20px;
+  
 
 }
 
 .Pst {
-  position: relative; 
   width: 560px;       
-  height: 392px;      
-  box-shadow: 10;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  cursor: pointer;
-
+  height: 380px;
 }
-
+.Prs, .Pry {
+  width: 350px;       
+  height: 380px;  
+}
+.Pst,.Prs, .Pry {
+    position: relative; 
+    box-shadow: 10;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    cursor: pointer;
+    margin-bottom: 120px
+  }
+  
 .bg-img {
       position: absolute;
       top: 0;
@@ -78,6 +118,7 @@
       object-fit: cover;
       border-radius: 20px; 
       z-index: 1;
+      box-shadow: 10px 10px 15px 0px rgba(0, 0, 0, 0.1);
       
 }
 .person-img {
@@ -89,7 +130,7 @@
       object-fit: contain;
       z-index: 2;         
     }
-  .ment {
+  .ment-text {
     position: absolute;
     font-size: 40px;
     z-index: 3;
@@ -107,16 +148,7 @@
     top: 54%;
     color: #12121281;
   }
-  .Prs {
-    position: relative; 
-    width: 350px;       
-    height: 380px;      
-    box-shadow: 10;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    cursor: pointer;
-  }
+  
 
   .choir-img {
     position: absolute;
@@ -127,6 +159,7 @@
     object-fit: cover;
     border-radius: 20px; 
     z-index: 1;
+    box-shadow: 10px 10px 15px 0px rgba(0, 0, 0, 0.1);
   }
   .praise-kr {
     position: absolute;
@@ -138,7 +171,7 @@
     line-height: 1.2;
     color: #fff;
   }
-  .praise {
+  .praise-text {
     position: absolute;
     font-size: 28px;
     z-index: 3;
@@ -146,3 +179,68 @@
     top: 37%;
     color: #fff;
   }
+
+ 
+  .pray-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px; 
+    z-index: 1;
+    box-shadow: 10px 10px 15px 0px rgba(0, 0, 0, 0.1);
+  }
+  .pray-kr {
+    position: absolute;
+    font-size: 35px;
+    z-index: 3;
+    right: 25px;
+    top: 3%;
+    line-height: 1.0;
+    color: rgba(66, 108, 197, 0.915);
+  }
+  .pray-event {
+    position: absolute;
+    font-size: 28px;
+    z-index: 3;
+    left: 25px;
+    top: 10%;
+    color: rgba(66, 108, 197, 0.915);
+  }
+
+  .card-info {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  padding-top: 15px; 
+  text-align: center;
+}
+.pst-date, .pst-para {
+    display: inline-block; 
+    vertical-align: middle;
+  }
+
+  .pst-date {
+    margin-right: 6px; 
+  }
+
+
+.pst-title, .choir-title, .event-title {
+  font-size: 25px;
+  font-family: 'GmarketSansBold', sans-serif;
+  font-weight: bold;
+  color: #183119;
+  margin-bottom: 1px;
+}
+
+.pst-date, .pst-para, .choir-date, .event-date {
+  font-size: 18px;
+  font-family: 'GmarketSansBold', serif;
+  font-weight: 700;
+  color: #666666;
+  margin: 2px 0;
+  padding: 5px 12px 0px;
+}
