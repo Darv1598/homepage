@@ -1,5 +1,4 @@
 import React from 'react';
-import logo from './logo.svg';
 import Home from './pages/home/Home';
 import About from './pages/about/About';
 import Worship from './pages/worship/Worship';
@@ -8,22 +7,17 @@ import Org from './pages/org/Org';
 import Mission from './pages/mission/Mission';
 import Raise from './pages/raise/Raise';
 import Gallery from './pages/gallery/Gallery';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './pages/common/Header';
-import Visual from './pages/home/sections/Visual';
-
-
-
-
+import { useCenterHorizontalScroll } from './hooks/useBrowserZoom';
 
 function App() {
-  return (
-    
-    <BrowserRouter>
-      {/* 상단 네비게이션바 (선택사항) */}
-      <Header></Header>
+  useCenterHorizontalScroll();
 
-      {/* URL 주소에 따라 화면을 갈아끼워주는 영역 */}
+  return (
+    <BrowserRouter>
+      <Header />
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -33,7 +27,6 @@ function App() {
         <Route path="/mission" element={<Mission />} />
         <Route path="/raise" element={<Raise />} />
         <Route path="/gallery" element={<Gallery />} />
-      
       </Routes>
     </BrowserRouter>
   );

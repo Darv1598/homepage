@@ -1,0 +1,85 @@
+.about-greeting {
+  padding: 8px 12px 40px;
+  color: #222222;
+
+  &__title {
+    margin: 0 0 28px;
+    font-family: 'Pretendard', 'Nanum Gothic', sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1;
+    color: #e8681a;
+    letter-spacing: -0.02em;
+  }
+
+  &__intro {
+    margin: 0 0 28px;
+    font-family: 'Pretendard', 'Nanum Gothic', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.9;
+    color: #333333;
+  }
+
+  &__body {
+    margin: 0 0 20px;
+    font-family: 'Pretendard', 'Nanum Gothic', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2;
+    color: #555555;
+    word-break: keep-all;
+
+    strong {
+      font-weight: 700;
+      color: #111111;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 48px;
+    min-height: 220px;
+  }
+
+  &__bible {
+    flex-shrink: 0;
+    width: 110px;
+    opacity: 0.85;
+  }
+
+  &__signature {
+    flex: 1;
+    text-align: center;
+    padding-bottom: 12px;
+  }
+
+  &__role {
+    margin: 0 0 8px;
+    font-family: 'Pretendard', 'Nanum Gothic', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #333333;
+  }
+
+  &__name {
+    margin: 0;
+    font-family: 'Pretendard', 'Nanum Gothic', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1;
+    color: #111111;
+    letter-spacing: -0.02em;
+  }
+
+  &__photo {
+    flex-shrink: 0;
+    width: 240px;
+    max-height: 280px;
+    object-fit: contain;
+    object-position: bottom right;
+  }
+}

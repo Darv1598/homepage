@@ -57,13 +57,11 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>주일낮설교</p>
+            <p className='menu-part'>수요예배설교</p>
+            <p className='menu-part'>찬양대영상</p>
+            <p className='menu-part'>특별행사영상</p>
+        
           </div>
         </div>
         
@@ -79,13 +77,11 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>전도회</p>
+            <p className='menu-part'>목장</p>
+            <p className='menu-part'>찬양대</p>
+            <p className='menu-part'>동호회</p>
+          
           </div>
         </div>
         
@@ -101,13 +97,12 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>유치부</p>
+            <p className='menu-part'>유초등부</p>
+            <p className='menu-part'>중고등부</p>
+            <p className='menu-part'>청년부</p>
+            <p className='menu-part'>장년부</p>
+            
           </div>
         </div>
         
@@ -123,13 +118,9 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>해외선교</p>
+            <p className='menu-part'>국내선교</p>
+            
           </div>
         </div>
         
@@ -145,13 +136,9 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>양육과 훈련</p>
+            <p className='menu-part'>새가족</p>
+            
           </div>
         </div>
         
@@ -167,13 +154,9 @@ export default function Header() {
           <div
             className='menu-body'
           >
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
-            <p className='menu-part'></p>
+            <p className='menu-part'>교회앨범</p>
+            <p className='menu-part'>교회주보</p>
+    
           </div>
         </div>
       </div>

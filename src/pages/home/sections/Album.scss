@@ -1,10 +1,17 @@
 .album-section {
+  /* 75% 기준 비율 고정 — 줌해도 배치 유지, 크기는 브라우저 줌과 같이 스케일 */
+  --design-width: 1320px;
   --quick-link-size: 220px;
-  --quick-link-overlap: calc(var(--quick-link-size) / 2);
+  --quick-link-overlap: 110px;
+  --album-radius: 47px;
+  --album-pad-x: 40px;
+  --grid-row-height: 160px;
+  --carousel-slide-height: 220px;
 
   position: relative;
   width: 100%;
-  padding: 0 24px;
+  min-width: 1400px;
+  padding: 0 40px 48px;
   box-sizing: border-box;
   overflow: visible;
   font-family: 'GmarketSansBold', 'Noto Sans KR', sans-serif;
@@ -31,6 +38,10 @@
   &.is-revealed .album-panel.reveal-item {
     transition-delay: 0.2s;
   }
+
+  &.is-revealed .album-contact.reveal-item {
+    transition-delay: 0.32s;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -46,27 +57,38 @@
   inset: 0;
   z-index: 0;
   background: #1a2d4f;
+  overflow: hidden;
 
   &__image,
   &__bokeh {
     position: absolute;
-    inset: 0;
+    left: 0;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+   object-fit: cover;
     pointer-events: none;
   }
 
+  /* 위: 십자가·성경 배경 */
+  &__image {
+    top: 0;
+    height: 42%;
+    object-position: center top;
+  }
+
+  /* 아래: 보케 라이트 배경 */
   &__bokeh {
-    mix-blend-mode: screen;
-    opacity: 0.85;
+    top: 38%;
+    bottom: 0;
+    height: auto;
+    object-position: center top;
   }
 }
 
 .album-inner {
   position: relative;
   z-index: 1;
-  max-width: 1320px;
+  width: var(--design-width);
+  max-width: var(--design-width);
   margin: 0 auto;
 }
 
@@ -79,7 +101,7 @@
   margin-bottom: calc(-1 * var(--quick-link-overlap));
   position: relative;
   z-index: 5;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 
 .album-quick-link {
@@ -136,11 +158,67 @@
 
 .album-panel {
   background: #ffffff;
-  border-radius: 47px;
-  padding: calc(var(--quick-link-overlap) + 24px) 40px 48px;
+  border-radius: var(--album-radius);
+  padding: calc(var(--quick-link-overlap) + 24px) var(--album-pad-x) 48px;
   box-sizing: border-box;
   position: relative;
   z-index: 1;
+}
+
+.album-contact {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  background: #ffffff;
+  border-radius: var(--album-radius);
+  padding: 48px 56px;
+  margin-top: 40px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__icon {
+    width: 44px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 12px;
+  }
+
+  &__title {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 800;
+    color: #5177b0;
+    letter-spacing: -0.5px;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: #5177b0;
+    font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+
+    p,
+    a {
+      display: block;
+      margin: 0;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  }
 }
 
 .album-carousel {
@@ -181,7 +259,7 @@
 
   &__slide {
     width: 100%;
-    height: 220px;
+    height: var(--carousel-slide-height);
     border-radius: 20px;
     background-size: cover;
     background-position: center;
@@ -207,14 +285,14 @@
 .album-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(4, 160px);
+  grid-template-rows: repeat(4, var(--grid-row-height));
   gap: 10px;
 }
 
 .album-card {
   position: relative;
   display: block;
-  min-height: 160px;
+  min-height: var(--grid-row-height);
   border-radius: 20px;
   overflow: hidden;
   background-size: cover;
@@ -269,63 +347,5 @@
     font-size: 18px;
     font-weight: 700;
     letter-spacing: 0.5px;
-  }
-}
-
-@media (max-width: 1100px) {
-  .album-grid {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: auto;
-  }
-
-  .album-card {
-    min-height: 180px;
-    grid-area: auto !important;
-  }
-}
-
-@media (max-width: 720px) {
-  .album-section {
-    --quick-link-size: 150px;
-    padding: 0 16px;
-  }
-
-  .album-quick-links {
-    gap: 16px;
-  }
-
-  .album-quick-link {
-    &__icon {
-      width: 48px;
-    }
-
-    &__label {
-      font-size: 15px;
-    }
-
-    &__sub {
-      font-size: 11px;
-    }
-  }
-
-  .album-panel {
-    padding: calc(var(--quick-link-overlap) + 16px) 20px 32px;
-    border-radius: 32px;
-  }
-
-  .album-heading {
-    font-size: 28px;
-  }
-
-  .album-carousel__slide {
-    height: 180px;
-  }
-
-  .album-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .album-card--large {
-    min-height: 200px;
   }
 }

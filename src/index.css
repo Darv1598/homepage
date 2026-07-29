@@ -1,9 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap');
+@import url('https://f.anyline.co.kr/webfonts/fontAll.css?ver=20200305');
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+/*
+  지금 브라우저 75%에서 보이던 크기를 디자인 기준(100%)으로 사용합니다.
+  Ctrl +/- 줌인·줌아웃 시 헤더·비주얼·앨범·푸터 전체가 같은 비율로 함께 스케일됩니다.
+*/
+html {
+  zoom: 0.75;
 }
 
 body {

@@ -3,6 +3,7 @@
 
 .Message {
   width: 100%;
+  min-width: 1400px;
   max-width: 100%;
   position: relative;
   z-index: 1;
@@ -28,16 +29,16 @@
     opacity: 1;
     transform: translateY(0);
     transition:
-      opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
-      transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  &.is-revealed .Middle1.reveal-item { transition-delay: 0.05s; }
-  &.is-revealed .Middle2.reveal-item { transition-delay: 0.18s; }
-  &.is-revealed .Middle3.reveal-item { transition-delay: 0.3s; }
-  &.is-revealed .Pst.reveal-item { transition-delay: 0.42s; }
-  &.is-revealed .Prs.reveal-item { transition-delay: 0.56s; }
-  &.is-revealed .Pry.reveal-item { transition-delay: 0.7s; }
+  &.is-revealed .Middle1.reveal-item { transition-delay: 0.08s; }
+  &.is-revealed .Middle2.reveal-item { transition-delay: 0.28s; }
+  &.is-revealed .Middle3.reveal-item { transition-delay: 0.48s; }
+  &.is-revealed .Pst.reveal-item { transition-delay: 0.68s; }
+  &.is-revealed .Prs.reveal-item { transition-delay: 0.9s; }
+  &.is-revealed .Pry.reveal-item { transition-delay: 1.12s; }
 }
 
 @media (prefers-reduced-motion: reduce) {

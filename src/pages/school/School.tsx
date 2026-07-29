@@ -1,11 +1,18 @@
 import React from 'react'
+import PageLayout from '../common/PageLayout'
+import { SIDE_MENUS } from '../common/sideMenus'
 import './School.scss'
 
-export default function 
-() {
+export default function School() {
+  const menu = SIDE_MENUS.school
+
   return (
-    <div>
-     <h3>주일학교 페이지입니다.</h3> 
-    </div>
+    <PageLayout
+      sideTitle={menu.title}
+      sideItems={[...menu.items]}
+      activeLabel={menu.defaultActive}
+    >
+      {/* 페이지별 본문은 여기에 작성 */}
+    </PageLayout>
   )
 }

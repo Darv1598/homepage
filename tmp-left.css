@@ -1,0 +1,29 @@
+﻿.awd_leftMenu_Wrap{
+	position:relative; 
+	float:left; 
+	width:280px;
+			font-family:'GmarketSansBold' !important; 
+	}
+
+.awd_leftMenu_top{
+	position:relative; 
+	float:left; 
+	width:100%; 
+	font-size:20px; 
+	font-weight:600;
+	height:55px; 
+	line-height:60px; 
+	vertical-align:middle; 
+	text-align:center;
+	color:#FFFFFF;
+	background:#465B86;
+}
+
+.awd_leftMenu_menu{
+	position:relative;
+	float:left;
+	width:100%;
+	margin-top:10px;
+			font-family:'GmarketSansBold'
+	}
+
